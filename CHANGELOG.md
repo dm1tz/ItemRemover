@@ -1,5 +1,16 @@
 # Changelog
 
+## [1.0.0](https://github.com/dm1tz/ItemRemover/compare/0.2.1...1.0.0) (2026-11-29)
+
+
+### ⚠ BREAKING CHANGES
+
+* requires ASF V7
+
+### Features
+
+* adapt to ASF V7.0.0.10 ([798caae](https://github.com/dm1tz/ItemRemover/commit/798caae5a8eeed956ce61b0f507c827fe0dd3b3b))
+
 ## [0.2.1](https://github.com/dm1tz/ItemRemover/compare/0.2.0...0.2.1) (2026-09-20)
 
 
