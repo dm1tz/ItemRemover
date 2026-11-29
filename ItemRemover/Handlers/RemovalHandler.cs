@@ -20,7 +20,7 @@ internal static class RemovalHandler {
 	internal static async Task<string> RemoveInventory(Bot bot, uint appID, ulong contextID, Func<Asset, bool>? filterFunction = null) {
 		ArgumentNullException.ThrowIfNull(bot);
 
-		InventoryHandler? inventoryHandler = bot.GetHandler<InventoryHandler>();
+		InventoryHandler? inventoryHandler = bot.GetRequiredHandler<InventoryHandler>();
 
 		if (inventoryHandler == null) {
 			throw new InvalidOperationException(nameof(inventoryHandler));
